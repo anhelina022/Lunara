@@ -339,6 +339,32 @@
 }
 
 
+/* client-words */
+
+.client-words {
+    text-align: center;
+    padding: 100px 40px;
+}
+
+.client-words_text {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    color: #603D15;
+    padding-bottom: 25px;
+    letter-spacing: 3px;
+}
+
+.client-words_title {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 400;
+    font-size: 60px;
+    color: #000000;
+    padding-bottom: 50px;
+}
+
+
+
+
 /* private-access */
 
 

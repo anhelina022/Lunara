@@ -342,8 +342,8 @@
 /* client-words */
 
 .client-words {
+    padding: 80px 20px;
     text-align: center;
-    padding: 100px 40px;
 }
 
 .client-words_text {
@@ -352,16 +352,79 @@
     color: #603D15;
     padding-bottom: 25px;
     letter-spacing: 3px;
+
+    /* color: #9d7956;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 12px; */
 }
 
 .client-words_title {
     font-family: 'Cormorant Garamond', serif;
     font-weight: 400;
-    font-size: 60px;
+    font-size: 40px;
     color: #000000;
     padding-bottom: 50px;
+    
 }
 
+.reviews {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 40px;
+    align-items: stretch;
+}
+
+.review {
+    background-color: #FCF1E7;
+    width: 250px;
+    padding: 30px;
+    text-align: left;
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+}
+
+.quote {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 64px;
+    color: #603D15;
+    line-height: 1;
+    margin-bottom: 5px;
+}
+
+.client_text {
+    font-family: 'Cormorant Garamond';
+    font-size: 24px;
+    line-height: 35px;
+}
+
+.stars {
+    color: #D5A344;
+    margin-top: auto;
+    padding-top: 20px;
+    margin-bottom: 10px;
+}
+
+.client {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.client_image {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.client h4,
+.client p {
+    margin: 0;
+    font-size: 12px;
+}
 
 
 
